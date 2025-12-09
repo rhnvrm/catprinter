@@ -1,0 +1,37 @@
+# Binaries
+*.bin
+/catprinter
+/cmd/catprinter/catprinter
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+
+# APK analysis
+*.apk
+*.xapk
+jadx-output/
+apktool-output/
+decompiled/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Nix
+result
+.direnv/
+.envrc
